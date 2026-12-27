@@ -107,7 +107,7 @@ for (FileName in FileNames) {
     dat <- read.csv(FileName, header = FALSE, sep = ",")
     scores <- dat$V1[1:(max.hours*3600/epoch.size)] #needs to match original code
     dt <- dat$V2 #prevents dropping of zeros
-    dt <- dat[1:(max.hours*3600/epoch.size)]
+    dt <- dt[1:(max.hours*3600/epoch.size)]
     
     rm(dat)
     
