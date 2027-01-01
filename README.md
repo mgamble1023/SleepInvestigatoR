@@ -1,9 +1,9 @@
 # SleepInvestigatoR
 A function for the analysis of scored rodent sleep
 
-**V4.1 has corrected a number of reported bugs. **
+**V4.1 has corrected a number of reported bugs.**
 
-Working on a new version available.
+Working on a new easier to use version.
 
 ## Overview
 
